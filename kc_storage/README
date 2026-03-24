@@ -1,0 +1,14 @@
+Environment settings:
+=============
+1.Setup msys2
+  a.Download msys2 from https://www.msys2.org/ 
+  b.Install msys2
+2.Get msys_setup_v0.4
+  a.one_click_setup.bat
+
+=============
+
+=============
+How to run scripts
+=============
+python .\scripts\xxxxxxxx.py
